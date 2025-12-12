@@ -1,0 +1,16 @@
+package br.com.ifpe.shopee.api.dto;
+
+import jakarta.validation.constraints.NotBlank;
+import lombok.Data;
+
+@Data
+public class EnderecoRequest {
+    @NotBlank private String cep;
+    @NotBlank private String rua;
+    @NotBlank private String bairro;
+    @NotBlank private String cidade;
+    @NotBlank private String estado;
+    @NotBlank private String numero;
+    private String complemento;
+    private String referencia;
+}
